@@ -1,0 +1,19 @@
+ASSIGNMENT
+
+Creat a function that asked the user what do they want to do 
+the first menu is deposit money
+the second menu is withdraw money
+the total balance is equals to 10,000
+
+if the user want to deposit money
+you will ask the user how much do they want to deposit
+
+after the deposit, add the amount to the balance and then print it
+
+
+if the user want to draw, ask the how much do they want to withdraw
+if the amount they want to withdraw is more then their balance in their account, 
+tell them insufficient fund.
+If it is enough then they can withdraw
+
+After withdrawal, subtract the amount withdrawn from their balance.
